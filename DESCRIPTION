@@ -1,6 +1,6 @@
 Package: QFeatures
 Title: Quantitative features for mass spectrometry data
-Version: 1.25.0
+Version: 1.25.1
 Authors@R: c(person("Laurent", "Gatto",
                     email = "laurent.gatto@uclouvain.be",
                     comment = c(ORCID = "0000-0002-1520-2268"),
@@ -42,7 +42,8 @@ Imports:
    tidyr,
    dplyr,
    tidyselect,
-   reshape2
+   reshape2,
+   MatrixGenerics
 Suggests:
    SingleCellExperiment,
    MsDataHub (>= 1.11.5),
@@ -95,4 +96,4 @@ Collate:
     'utils.R'
     'display.R'
 Roxygen: list(markdown=TRUE)
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2

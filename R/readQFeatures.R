@@ -340,7 +340,7 @@ readQFeatures <- function(assayData,
         el <- .splitSE(se, runs, verbose)
         el <- .createUniqueColnames(el, quantCols)
     } else {
-        el <- structure(list(se), .Names = name[1])
+        el <- structure(list(se), names = name[1])
     }
     if (removeEmptyCols) el <- .removeEmptyColumns(el)
     if (verbose) message("Formatting sample annotations (colData).")

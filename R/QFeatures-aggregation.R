@@ -586,6 +586,7 @@ rowMedianPolish <- function(x, ...) {
     res
 }
 
+#' @importMethodsFrom MatrixGenerics rowSds
 .aggregateSamplesSE <- function(object, scol, fun, ...) {
     if (missing(scol) || !length(scol))
         stop("'scol' is required.")

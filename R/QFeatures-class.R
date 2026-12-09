@@ -1155,7 +1155,7 @@ setReplaceMethod(
     ## Convert y to a list, if not already a list and check content
     if (!is.list(y) && !inherits(y, "List")) {
         stopifnot(is.character(name))
-        y <- structure(list(y), .Names = name[1])
+        y <- structure(list(y), names = name[1])
     } else {
         if (!missing(name)) {
             warning("'y' is provided as a list, 'name' is ignored.")
