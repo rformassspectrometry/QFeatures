@@ -50,8 +50,8 @@ name: R-CMD-check-bioc
 ## "/nocache" in the commit message.
 env:
   has_testthat: 'true'
-  run_covr: 'true'
-  run_pkgdown: 'false' ## use dedicated action pkgdown.yaml
+  run_covr: 'false'
+  run_pkgdown: 'true' ## use dedicated action pkgdown.yaml
   has_RUnit: 'false'
   cache-version: 'cache-v2'
 
