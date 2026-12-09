@@ -615,13 +615,13 @@ Expression intensities for the protein *P02787ups\|TRFE_HUMAN_UPS*
 
 ## Session information
 
-    ## R version 4.6.1 (2026-06-24)
+    ## R Under development (unstable) (2026-12-03 r91024)
     ## Platform: x86_64-pc-linux-gnu
-    ## Running under: Ubuntu 24.04.5 LTS
+    ## Running under: Ubuntu 26.04.1 LTS
     ## 
     ## Matrix products: default
     ## BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     ## 
     ## locale:
     ##  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -639,45 +639,45 @@ Expression intensities for the protein *P02787ups\|TRFE_HUMAN_UPS*
     ## [8] base     
     ## 
     ## other attached packages:
-    ##  [1] gplots_3.3.0                MsDataHub_1.13.3           
-    ##  [3] dplyr_1.2.1                 ggplot2_4.0.3              
-    ##  [5] QFeatures_1.23.3            MultiAssayExperiment_1.39.1
-    ##  [7] SummarizedExperiment_1.43.0 Biobase_2.73.2             
-    ##  [9] GenomicRanges_1.65.4        Seqinfo_1.3.2              
-    ## [11] IRanges_2.47.5              S4Vectors_0.51.10          
-    ## [13] BiocGenerics_0.59.13        generics_0.1.4             
-    ## [15] MatrixGenerics_1.25.0       matrixStats_1.5.0          
-    ## [17] BiocStyle_2.41.0           
+    ##  [1] gplots_3.3.0                MsDataHub_1.15.0           
+    ##  [3] dplyr_1.2.1                 ggplot2_4.0.5              
+    ##  [5] QFeatures_1.25.1            MultiAssayExperiment_1.41.1
+    ##  [7] SummarizedExperiment_1.45.0 Biobase_2.75.1             
+    ##  [9] GenomicRanges_1.67.0        Seqinfo_1.5.0              
+    ## [11] IRanges_2.49.0              S4Vectors_0.53.1           
+    ## [13] BiocGenerics_0.61.1         generics_0.1.4             
+    ## [15] MatrixGenerics_1.27.0       matrixStats_1.5.0          
+    ## [17] BiocStyle_2.43.0           
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] bitops_1.1-0            DBI_1.3.0               httr2_1.3.0            
+    ##  [1] bitops_1.1-0            DBI_1.4.0               httr2_1.3.0            
     ##  [4] rlang_1.3.0             magrittr_2.0.5          clue_0.3-68            
-    ##  [7] otel_0.2.0              compiler_4.6.1          RSQLite_3.53.3         
-    ## [10] png_0.1-9               systemfonts_1.3.2       vctrs_0.7.3            
-    ## [13] reshape2_1.4.5          stringr_1.6.0           ProtGenerics_1.45.0    
+    ##  [7] otel_0.3.0              compiler_4.7.0          RSQLite_3.54.1         
+    ## [10] png_0.1-9               systemfonts_1.3.5       vctrs_0.7.3            
+    ## [13] reshape2_1.4.5          stringr_1.6.0           ProtGenerics_1.47.0    
     ## [16] pkgconfig_2.0.3         crayon_1.5.3            fastmap_1.2.0          
-    ## [19] dbplyr_2.6.0            XVector_0.53.0          labeling_0.4.3         
-    ## [22] caTools_1.18.4          rmarkdown_2.32          ragg_1.5.2             
-    ## [25] purrr_1.2.2             bit_4.6.0               xfun_0.62              
+    ## [19] dbplyr_2.6.0            XVector_0.55.0          labeling_0.4.3         
+    ## [22] caTools_1.18.5          rmarkdown_2.32          ragg_1.5.2             
+    ## [25] purrr_1.2.2             bit_4.6.0               xfun_0.63              
     ## [28] cachem_1.1.0            jsonlite_2.0.0          blob_1.3.0             
-    ## [31] DelayedArray_0.39.8     cluster_2.1.8.3         R6_2.6.1               
+    ## [31] DelayedArray_0.41.0     cluster_2.1.8.3         R6_2.6.1               
     ## [34] bslib_0.12.0            stringi_1.8.9           RColorBrewer_1.1-3     
-    ## [37] limma_3.99.4            jquerylib_0.1.4         Rcpp_1.1.2             
-    ## [40] bookdown_0.48           knitr_1.52              BiocBaseUtils_1.15.1   
+    ## [37] limma_4.1.3             jquerylib_0.1.4         Rcpp_1.1.2             
+    ## [40] bookdown_0.48           knitr_1.52              BiocBaseUtils_1.17.0   
     ## [43] Matrix_1.7-6            igraph_2.3.4            tidyselect_1.2.1       
-    ## [46] abind_1.4-8             yaml_2.3.12             curl_8.1.0             
+    ## [46] abind_1.4-8             yaml_2.3.12             curl_8.2.0             
     ## [49] lattice_0.23-1          tibble_3.3.1            plyr_1.8.9             
-    ## [52] withr_3.0.3             KEGGREST_1.53.6         S7_0.2.2               
-    ## [55] evaluate_1.0.5          desc_1.4.3              BiocFileCache_3.3.3    
-    ## [58] ExperimentHub_3.3.2     Biostrings_2.81.9       pillar_1.11.1          
+    ## [52] withr_3.0.3             KEGGREST_1.55.0         S7_1.0.1               
+    ## [55] evaluate_1.0.5          desc_1.4.3              BiocFileCache_3.5.0    
+    ## [58] ExperimentHub_3.5.0     Biostrings_2.83.1       pillar_1.11.1          
     ## [61] BiocManager_1.30.27     filelock_1.0.3          KernSmooth_2.23-27     
-    ## [64] BiocVersion_3.24.0      scales_1.4.0            gtools_3.9.5           
-    ## [67] glue_1.8.1              lazyeval_0.2.3          tools_4.6.1            
-    ## [70] AnnotationHub_4.3.3     fs_2.1.0                grid_4.6.1             
-    ## [73] tidyr_1.3.2             MsCoreUtils_1.25.4      AnnotationDbi_1.75.2   
-    ## [76] cli_3.6.6               rappdirs_0.3.4          textshaping_1.0.5      
-    ## [79] S4Arrays_1.13.2         AnnotationFilter_1.37.0 gtable_0.3.6           
-    ## [82] sass_0.4.10             digest_0.6.39           SparseArray_1.13.4     
+    ## [64] BiocVersion_3.25.1      scales_1.4.0            gtools_3.9.5           
+    ## [67] glue_1.8.1              lazyeval_0.2.3          tools_4.7.0            
+    ## [70] AnnotationHub_4.5.0     fs_2.1.0                grid_4.7.0             
+    ## [73] tidyr_1.3.2             MsCoreUtils_1.25.4      AnnotationDbi_1.77.1   
+    ## [76] cli_3.6.6               rappdirs_0.3.4          textshaping_1.1.0      
+    ## [79] S4Arrays_1.15.0         AnnotationFilter_1.39.0 gtable_0.3.6           
+    ## [82] sass_0.5.0              digest_0.6.39           SparseArray_1.15.0     
     ## [85] htmlwidgets_1.6.4       farver_2.1.2            memoise_2.0.1          
     ## [88] htmltools_0.5.9         pkgdown_2.2.1.9000      lifecycle_1.0.5        
     ## [91] httr_1.4.9              statmod_1.5.2           bit64_4.8.6            

@@ -154,9 +154,9 @@ further access its quantitative data and metadata using the `assay` and
     ## 6        -0.67     21.27 Nucleus - ...
 
 For further details on how to manipulate such objects, refer to the
-*[MultiAssayExperiment](https://bioconductor.org/packages/3.24/MultiAssayExperiment)*
+*[MultiAssayExperiment](https://bioconductor.org/packages/3.25/MultiAssayExperiment)*
 (Ramos et al. 2017) and
-*[SummarizedExperiment](https://bioconductor.org/packages/3.24/SummarizedExperiment)*
+*[SummarizedExperiment](https://bioconductor.org/packages/3.25/SummarizedExperiment)*
 (Morgan et al. 2019) packages.
 
 As illustrated in figure @ref(fig:featuresplot), an central
@@ -575,13 +575,13 @@ The same filters can be created using the forumla interface:
 
 ## Session information
 
-    ## R version 4.6.1 (2026-06-24)
+    ## R Under development (unstable) (2026-12-03 r91024)
     ## Platform: x86_64-pc-linux-gnu
-    ## Running under: Ubuntu 24.04.5 LTS
+    ## Running under: Ubuntu 26.04.1 LTS
     ## 
     ## Matrix products: default
     ## BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     ## 
     ## locale:
     ##  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -599,38 +599,38 @@ The same filters can be created using the forumla interface:
     ## [8] base     
     ## 
     ## other attached packages:
-    ##  [1] ggplot2_4.0.3               QFeatures_1.23.3           
-    ##  [3] MultiAssayExperiment_1.39.1 SummarizedExperiment_1.43.0
-    ##  [5] Biobase_2.73.2              GenomicRanges_1.65.4       
-    ##  [7] Seqinfo_1.3.2               IRanges_2.47.5             
-    ##  [9] S4Vectors_0.51.10           BiocGenerics_0.59.13       
-    ## [11] generics_0.1.4              MatrixGenerics_1.25.0      
-    ## [13] matrixStats_1.5.0           BiocStyle_2.41.0           
+    ##  [1] ggplot2_4.0.5               QFeatures_1.25.1           
+    ##  [3] MultiAssayExperiment_1.41.1 SummarizedExperiment_1.45.0
+    ##  [5] Biobase_2.75.1              GenomicRanges_1.67.0       
+    ##  [7] Seqinfo_1.5.0               IRanges_2.49.0             
+    ##  [9] S4Vectors_0.53.1            BiocGenerics_0.61.1        
+    ## [11] generics_0.1.4              MatrixGenerics_1.27.0      
+    ## [13] matrixStats_1.5.0           BiocStyle_2.43.0           
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] gtable_0.3.6            xfun_0.62               bslib_0.12.0           
+    ##  [1] gtable_0.3.6            xfun_0.63               bslib_0.12.0           
     ##  [4] htmlwidgets_1.6.4       lattice_0.23-1          vctrs_0.7.3            
-    ##  [7] tools_4.6.1             tibble_3.3.1            cluster_2.1.8.3        
-    ## [10] BiocBaseUtils_1.15.1    pkgconfig_2.0.3         Matrix_1.7-6           
-    ## [13] RColorBrewer_1.1-3      S7_0.2.2                desc_1.4.3             
-    ## [16] lifecycle_1.0.5         farver_2.1.2            compiler_4.6.1         
-    ## [19] stringr_1.6.0           textshaping_1.0.5       clue_0.3-68            
-    ## [22] htmltools_0.5.9         sass_0.4.10             yaml_2.3.12            
+    ##  [7] tools_4.7.0             tibble_3.3.1            cluster_2.1.8.3        
+    ## [10] BiocBaseUtils_1.17.0    pkgconfig_2.0.3         Matrix_1.7-6           
+    ## [13] RColorBrewer_1.1-3      S7_1.0.1                desc_1.4.3             
+    ## [16] lifecycle_1.0.5         farver_2.1.2            compiler_4.7.0         
+    ## [19] stringr_1.6.0           textshaping_1.1.0       clue_0.3-68            
+    ## [22] htmltools_0.5.9         sass_0.5.0              yaml_2.3.12            
     ## [25] lazyeval_0.2.3          pkgdown_2.2.1.9000      pillar_1.11.1          
     ## [28] jquerylib_0.1.4         tidyr_1.3.2             MASS_7.3-66            
-    ## [31] DelayedArray_0.39.8     cachem_1.1.0            abind_1.4-8            
+    ## [31] DelayedArray_0.41.0     cachem_1.1.0            abind_1.4-8            
     ## [34] tidyselect_1.2.1        digest_0.6.39           stringi_1.8.9          
     ## [37] purrr_1.2.2             dplyr_1.2.1             reshape2_1.4.5         
     ## [40] bookdown_0.48           labeling_0.4.3          fastmap_1.2.0          
-    ## [43] grid_4.6.1              cli_3.6.6               SparseArray_1.13.4     
-    ## [46] magrittr_2.0.5          S4Arrays_1.13.2         withr_3.0.3            
-    ## [49] scales_1.4.0            rmarkdown_2.32          XVector_0.53.0         
-    ## [52] igraph_2.3.4            otel_0.2.0              ragg_1.5.2             
+    ## [43] grid_4.7.0              cli_3.6.6               SparseArray_1.15.0     
+    ## [46] magrittr_2.0.5          S4Arrays_1.15.0         withr_3.0.3            
+    ## [49] scales_1.4.0            rmarkdown_2.32          XVector_0.55.0         
+    ## [52] igraph_2.3.4            otel_0.3.0              ragg_1.5.2             
     ## [55] evaluate_1.0.5          knitr_1.52              rlang_1.3.0            
     ## [58] Rcpp_1.1.2              glue_1.8.1              BiocManager_1.30.27    
-    ## [61] jsonlite_2.0.0          AnnotationFilter_1.37.0 R6_2.6.1               
-    ## [64] plyr_1.8.9              systemfonts_1.3.2       fs_2.1.0               
-    ## [67] ProtGenerics_1.45.0     MsCoreUtils_1.25.4
+    ## [61] jsonlite_2.0.0          AnnotationFilter_1.39.0 R6_2.6.1               
+    ## [64] plyr_1.8.9              systemfonts_1.3.5       fs_2.1.0               
+    ## [67] ProtGenerics_1.47.0     MsCoreUtils_1.25.4
 
 ## License
 

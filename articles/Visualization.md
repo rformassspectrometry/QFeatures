@@ -248,13 +248,13 @@ interest, which can then be visualised as a heatmap (figure
 
 ## Session information
 
-    ## R version 4.6.1 (2026-06-24)
+    ## R Under development (unstable) (2026-12-03 r91024)
     ## Platform: x86_64-pc-linux-gnu
-    ## Running under: Ubuntu 24.04.5 LTS
+    ## Running under: Ubuntu 26.04.1 LTS
     ## 
     ## Matrix products: default
     ## BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     ## 
     ## locale:
     ##  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -272,42 +272,42 @@ interest, which can then be visualised as a heatmap (figure
     ## [8] methods   base     
     ## 
     ## other attached packages:
-    ##  [1] ComplexHeatmap_2.29.0       ggplot2_4.0.3              
-    ##  [3] QFeatures_1.23.3            MultiAssayExperiment_1.39.1
-    ##  [5] SummarizedExperiment_1.43.0 Biobase_2.73.2             
-    ##  [7] GenomicRanges_1.65.4        Seqinfo_1.3.2              
-    ##  [9] IRanges_2.47.5              S4Vectors_0.51.10          
-    ## [11] BiocGenerics_0.59.13        generics_0.1.4             
-    ## [13] MatrixGenerics_1.25.0       matrixStats_1.5.0          
-    ## [15] BiocStyle_2.41.0           
+    ##  [1] ComplexHeatmap_2.31.1       ggplot2_4.0.5              
+    ##  [3] QFeatures_1.25.1            MultiAssayExperiment_1.41.1
+    ##  [5] SummarizedExperiment_1.45.0 Biobase_2.75.1             
+    ##  [7] GenomicRanges_1.67.0        Seqinfo_1.5.0              
+    ##  [9] IRanges_2.49.0              S4Vectors_0.53.1           
+    ## [11] BiocGenerics_0.61.1         generics_0.1.4             
+    ## [13] MatrixGenerics_1.27.0       matrixStats_1.5.0          
+    ## [15] BiocStyle_2.43.0           
     ## 
     ## loaded via a namespace (and not attached):
     ##  [1] tidyselect_1.2.1        dplyr_1.2.1             farver_2.1.2           
-    ##  [4] S7_0.2.2                fastmap_1.2.0           lazyeval_0.2.3         
+    ##  [4] S7_1.0.1                fastmap_1.2.0           lazyeval_0.2.3         
     ##  [7] digest_0.6.39           lifecycle_1.0.5         cluster_2.1.8.3        
-    ## [10] ProtGenerics_1.45.0     magrittr_2.0.5          compiler_4.6.1         
-    ## [13] rlang_1.3.0             sass_0.4.10             tools_4.6.1            
+    ## [10] ProtGenerics_1.47.0     magrittr_2.0.5          compiler_4.7.0         
+    ## [13] rlang_1.3.0             sass_0.5.0              tools_4.7.0            
     ## [16] igraph_2.3.4            yaml_2.3.12             knitr_1.52             
-    ## [19] S4Arrays_1.13.2         labeling_0.4.3          htmlwidgets_1.6.4      
-    ## [22] DelayedArray_0.39.8     plyr_1.8.9              RColorBrewer_1.1-3     
+    ## [19] S4Arrays_1.15.0         labeling_0.4.3          htmlwidgets_1.6.4      
+    ## [22] DelayedArray_0.41.0     plyr_1.8.9              RColorBrewer_1.1-3     
     ## [25] abind_1.4-8             withr_3.0.3             purrr_1.2.2            
     ## [28] desc_1.4.3              colorspace_2.1-4        scales_1.4.0           
     ## [31] iterators_1.0.14        MASS_7.3-66             cli_3.6.6              
     ## [34] crayon_1.5.3            rmarkdown_2.32          ragg_1.5.2             
-    ## [37] otel_0.2.0              rjson_0.2.23            reshape2_1.4.5         
-    ## [40] BiocBaseUtils_1.15.1    cachem_1.1.0            stringr_1.6.0          
-    ## [43] parallel_4.6.1          AnnotationFilter_1.37.0 BiocManager_1.30.27    
-    ## [46] XVector_0.53.0          vctrs_0.7.3             Matrix_1.7-6           
+    ## [37] otel_0.3.0              rjson_0.2.23            reshape2_1.4.5         
+    ## [40] BiocBaseUtils_1.17.0    cachem_1.1.0            stringr_1.6.0          
+    ## [43] parallel_4.7.0          AnnotationFilter_1.39.0 BiocManager_1.30.27    
+    ## [46] XVector_0.55.0          vctrs_0.7.3             Matrix_1.7-6           
     ## [49] jsonlite_2.0.0          bookdown_0.48           GetoptLong_1.1.1       
-    ## [52] clue_0.3-68             magick_2.9.1            systemfonts_1.3.2      
+    ## [52] clue_0.3-68             magick_2.9.1            systemfonts_1.3.5      
     ## [55] foreach_1.5.2           tidyr_1.3.2             jquerylib_0.1.4        
     ## [58] glue_1.8.1              pkgdown_2.2.1.9000      codetools_0.2-20       
     ## [61] shape_1.4.6.1           stringi_1.8.9           gtable_0.3.6           
     ## [64] tibble_3.3.1            pillar_1.11.1           htmltools_0.5.9        
-    ## [67] circlize_0.4.18         R6_2.6.1                textshaping_1.0.5      
+    ## [67] circlize_0.4.18         R6_2.6.1                textshaping_1.1.0      
     ## [70] doParallel_1.0.17       evaluate_1.0.5          lattice_0.23-1         
     ## [73] png_0.1-9               bslib_0.12.0            Rcpp_1.1.2             
-    ## [76] SparseArray_1.13.4      xfun_0.62               GlobalOptions_0.1.4    
+    ## [76] SparseArray_1.15.0      xfun_0.63               GlobalOptions_0.1.4    
     ## [79] MsCoreUtils_1.25.4      fs_2.1.0                pkgconfig_2.0.3
 
 ## License

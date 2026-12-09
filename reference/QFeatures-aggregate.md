@@ -214,7 +214,11 @@ feat1
 
 ## Aggregate PSMs into peptides
 feat1 <- aggregateFeatures(feat1, "psms", "Sequence", name = "peptides")
-#>   |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+#> 
+  |                                                                            
+  |                                                                      |   0%
+  |                                                                            
+  |======================================================================| 100%
 feat1
 #> An instance of class QFeatures (type: bulk) with 2 sets:
 #> 
@@ -223,7 +227,11 @@ feat1
 
 ## Aggregate peptides into proteins
 feat1 <- aggregateFeatures(feat1, "peptides", "Protein", name = "proteins")
-#>   |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+#> 
+  |                                                                            
+  |                                                                      |   0%
+  |                                                                            
+  |======================================================================| 100%
 feat1
 #> An instance of class QFeatures (type: bulk) with 3 sets:
 #> 
@@ -288,7 +296,11 @@ rowData(ft_na[[1]])
 
 ## By default, missing values are propagated
 ft2 <- aggregateFeatures(ft_na, 1, fcol = "X", fun = colSums)
-#>   |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+#> 
+  |                                                                            
+  |                                                                      |   0%
+  |                                                                            
+  |======================================================================| 100%
 #> The following messages occurred during aggregation:
 #> 
 #> Your quantitative data contain missing values. Please read the relevant
@@ -316,7 +328,11 @@ rowData(ft2[[2]])
 
 ## Ignored when setting na.rm = TRUE
 ft3 <- aggregateFeatures(ft_na, 1, fcol = "X", fun = colSums, na.rm = TRUE)
-#>   |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+#> 
+  |                                                                            
+  |                                                                      |   0%
+  |                                                                            
+  |======================================================================| 100%
 #> The following messages occurred during aggregation:
 #> 
 #> Your quantitative data contain missing values. Please read the relevant
@@ -357,7 +373,11 @@ rowData(ft_na[[1]])
 #> d         2           B
 
 ft3 <- aggregateFeatures(ft_na, 1, fcol = "X", fun = colSums)
-#>   |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+#> 
+  |                                                                            
+  |                                                                      |   0%
+  |                                                                            
+  |======================================================================| 100%
 #> The following messages occurred during aggregation:
 #> 
 #> Your quantitative and row data contain missing values. Please read the
@@ -440,7 +460,11 @@ assay(se2)
 ft <- QFeatures(list(peps = se))
 ft <- aggregateFeatures(ft, "peps", "adjacencyMatrix", name = "protsByMat",
                         fun = MsCoreUtils::colMeansMat)
-#>   |                                                                              |                                                                      |   0%  |                                                                              |======================================================================| 100%
+#> 
+  |                                                                            
+  |                                                                      |   0%
+  |                                                                            
+  |======================================================================| 100%
 assay(ft[[2]])
 #>         S1    S2
 #> ProtA 3.50 13.50

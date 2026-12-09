@@ -13,9 +13,9 @@ package. This vignette is distributed under a CC BY-SA license.
 This vignette provides a technical description of the imputation
 functionality available in the *R for Mass Spectrometry* packages, in
 particular
-*[MsCoreUtils](https://bioconductor.org/packages/3.24/MsCoreUtils)* for
+*[MsCoreUtils](https://bioconductor.org/packages/3.25/MsCoreUtils)* for
 the implementation and
-*[QFeatures](https://bioconductor.org/packages/3.24/QFeatures)* for the
+*[QFeatures](https://bioconductor.org/packages/3.25/QFeatures)* for the
 high level application. These packages depend on other ones for the
 specific imputation implementation approaches.
 
@@ -55,7 +55,7 @@ values - the
 function can be used to such effect.
 
 The imputation methods available in the
-*[MsCoreUtils](https://bioconductor.org/packages/3.24/MsCoreUtils)*
+*[MsCoreUtils](https://bioconductor.org/packages/3.25/MsCoreUtils)*
 package can be listed programmatically with the
 [`imputeMethods()`](https://rdrr.io/pkg/MsCoreUtils/man/imputation.html)
 function and are documented in the
@@ -527,13 +527,13 @@ affected by the split and get the smallest values in each row.
 
 ## Session information
 
-    ## R version 4.6.1 (2026-06-24)
+    ## R Under development (unstable) (2026-12-03 r91024)
     ## Platform: x86_64-pc-linux-gnu
-    ## Running under: Ubuntu 24.04.5 LTS
+    ## Running under: Ubuntu 26.04.1 LTS
     ## 
     ## Matrix products: default
     ## BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     ## 
     ## locale:
     ##  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -551,35 +551,35 @@ affected by the split and get the smallest values in each row.
     ## [8] base     
     ## 
     ## other attached packages:
-    ##  [1] QFeatures_1.23.3            MultiAssayExperiment_1.39.1
-    ##  [3] SummarizedExperiment_1.43.0 Biobase_2.73.2             
-    ##  [5] GenomicRanges_1.65.4        Seqinfo_1.3.2              
-    ##  [7] IRanges_2.47.5              S4Vectors_0.51.10          
-    ##  [9] BiocGenerics_0.59.13        generics_0.1.4             
-    ## [11] MatrixGenerics_1.25.0       matrixStats_1.5.0          
-    ## [13] MsCoreUtils_1.25.4          BiocStyle_2.41.0           
+    ##  [1] QFeatures_1.25.1            MultiAssayExperiment_1.41.1
+    ##  [3] SummarizedExperiment_1.45.0 Biobase_2.75.1             
+    ##  [5] GenomicRanges_1.67.0        Seqinfo_1.5.0              
+    ##  [7] IRanges_2.49.0              S4Vectors_0.53.1           
+    ##  [9] BiocGenerics_0.61.1         generics_0.1.4             
+    ## [11] MatrixGenerics_1.27.0       matrixStats_1.5.0          
+    ## [13] MsCoreUtils_1.25.4          BiocStyle_2.43.0           
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] tidyr_1.3.2             sass_0.4.10             SparseArray_1.13.4     
+    ##  [1] tidyr_1.3.2             sass_0.5.0              SparseArray_1.15.0     
     ##  [4] stringi_1.8.9           lattice_0.23-1          magrittr_2.0.5         
-    ##  [7] digest_0.6.39           evaluate_1.0.5          grid_4.6.1             
+    ##  [7] digest_0.6.39           evaluate_1.0.5          grid_4.7.0             
     ## [10] bookdown_0.48           fastmap_1.2.0           plyr_1.8.9             
-    ## [13] jsonlite_2.0.0          Matrix_1.7-6            ProtGenerics_1.45.0    
+    ## [13] jsonlite_2.0.0          Matrix_1.7-6            ProtGenerics_1.47.0    
     ## [16] BiocManager_1.30.27     purrr_1.2.2             lazyeval_0.2.3         
-    ## [19] textshaping_1.0.5       jquerylib_0.1.4         abind_1.4-8            
-    ## [22] cli_3.6.6               rlang_1.3.0             XVector_0.53.0         
-    ## [25] cachem_1.1.0            DelayedArray_0.39.8     yaml_2.3.12            
-    ## [28] otel_0.2.0              S4Arrays_1.13.2         tools_4.6.1            
+    ## [19] textshaping_1.1.0       jquerylib_0.1.4         abind_1.4-8            
+    ## [22] cli_3.6.6               rlang_1.3.0             XVector_0.55.0         
+    ## [25] cachem_1.1.0            DelayedArray_0.41.0     yaml_2.3.12            
+    ## [28] otel_0.3.0              S4Arrays_1.15.0         tools_4.7.0            
     ## [31] reshape2_1.4.5          dplyr_1.2.1             vctrs_0.7.3            
     ## [34] R6_2.6.1                lifecycle_1.0.5         stringr_1.6.0          
     ## [37] fs_2.1.0                htmlwidgets_1.6.4       clue_0.3-68            
     ## [40] MASS_7.3-66             ragg_1.5.2              cluster_2.1.8.3        
     ## [43] pkgconfig_2.0.3         desc_1.4.3              pillar_1.11.1          
     ## [46] pkgdown_2.2.1.9000      bslib_0.12.0            Rcpp_1.1.2             
-    ## [49] glue_1.8.1              systemfonts_1.3.2       tidyselect_1.2.1       
-    ## [52] tibble_3.3.1            xfun_0.62               knitr_1.52             
-    ## [55] AnnotationFilter_1.37.0 igraph_2.3.4            htmltools_0.5.9        
-    ## [58] rmarkdown_2.32          compiler_4.6.1
+    ## [49] glue_1.8.1              systemfonts_1.3.5       tidyselect_1.2.1       
+    ## [52] tibble_3.3.1            xfun_0.63               knitr_1.52             
+    ## [55] AnnotationFilter_1.39.0 igraph_2.3.4            htmltools_0.5.9        
+    ## [58] rmarkdown_2.32          compiler_4.7.0
 
 ## License
 

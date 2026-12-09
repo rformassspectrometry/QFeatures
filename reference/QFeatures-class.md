@@ -366,6 +366,7 @@ Laurent Gatto
 ## ------------------------
 
 QFeatures()
+#> Warning: Replacing special names ‘.Names’ is deprecated; use ‘names’ instead.
 #> An empty instance of class QFeatures (type: bulk)
 
 ## -----------------------------------

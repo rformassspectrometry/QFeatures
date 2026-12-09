@@ -89,7 +89,7 @@ Each file can be accessed with the function that has its name:
     ## loading from cache
 
     ##                                                  EH10423 
-    ## "/github/home/.cache/R/ExperimentHub/137e7cde8a80_10490"
+    ## "/github/home/.cache/R/ExperimentHub/44345a64c460_10490"
 
 \
 [`Derks_2022_plex_DIA_DIANN_report_subset.tsv`](https://rformassspectrometry.github.io/MsDataHub/reference/miscDdaDia.html)`(``)`
@@ -97,8 +97,8 @@ Each file can be accessed with the function that has its name:
     ## see ?MsDataHub and browseVignettes('MsDataHub') for documentation
     ## loading from cache
 
-    ##                                                  EH10421 
-    ## "/github/home/.cache/R/ExperimentHub/137e7a0da48d_10488"
+    ##                                                 EH10421 
+    ## "/github/home/.cache/R/ExperimentHub/44345bfbc74_10488"
 
 and imported as a standard `data.frame` using the usual `read.*()`
 functions (see below).
@@ -715,13 +715,13 @@ a separate *psm.tsv* file produced for each run:
 
 ## Session information
 
-    R version 4.6.1 (2026-06-24)
+    R Under development (unstable) (2026-12-03 r91024)
     Platform: x86_64-pc-linux-gnu
-    Running under: Ubuntu 24.04.5 LTS
+    Running under: Ubuntu 26.04.1 LTS
 
     Matrix products: default
     BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 
     locale:
      [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -739,45 +739,45 @@ a separate *psm.tsv* file produced for each run:
     [8] methods   base     
 
     other attached packages:
-     [1] QFeatures_1.23.3            MultiAssayExperiment_1.39.1
-     [3] SummarizedExperiment_1.43.0 Biobase_2.73.2             
-     [5] GenomicRanges_1.65.4        Seqinfo_1.3.2              
-     [7] IRanges_2.47.5              S4Vectors_0.51.10          
-     [9] BiocGenerics_0.59.13        generics_0.1.4             
-    [11] MatrixGenerics_1.25.0       matrixStats_1.5.0          
-    [13] MsDataHub_1.13.3            ComplexHeatmap_2.29.0      
-    [15] BiocStyle_2.41.0           
+     [1] QFeatures_1.25.1            MultiAssayExperiment_1.41.1
+     [3] SummarizedExperiment_1.45.0 Biobase_2.75.1             
+     [5] GenomicRanges_1.67.0        Seqinfo_1.5.0              
+     [7] IRanges_2.49.0              S4Vectors_0.53.1           
+     [9] BiocGenerics_0.61.1         generics_0.1.4             
+    [11] MatrixGenerics_1.27.0       matrixStats_1.5.0          
+    [13] MsDataHub_1.15.0            ComplexHeatmap_2.31.1      
+    [15] BiocStyle_2.43.0           
 
     loaded via a namespace (and not attached):
-     [1] DBI_1.3.0               httr2_1.3.0             rlang_1.3.0            
+     [1] DBI_1.4.0               httr2_1.3.0             rlang_1.3.0            
      [4] magrittr_2.0.5          clue_0.3-68             GetoptLong_1.1.1       
-     [7] otel_0.2.0              compiler_4.6.1          RSQLite_3.53.3         
-    [10] reshape2_1.4.5          png_0.1-9               systemfonts_1.3.2      
-    [13] vctrs_0.7.3             stringr_1.6.0           ProtGenerics_1.45.0    
+     [7] otel_0.3.0              compiler_4.7.0          RSQLite_3.54.1         
+    [10] reshape2_1.4.5          png_0.1-9               systemfonts_1.3.5      
+    [13] vctrs_0.7.3             stringr_1.6.0           ProtGenerics_1.47.0    
     [16] pkgconfig_2.0.3         shape_1.4.6.1           crayon_1.5.3           
     [19] fastmap_1.2.0           dbplyr_2.6.0            magick_2.9.1           
-    [22] XVector_0.53.0          rmarkdown_2.32          ragg_1.5.2             
-    [25] purrr_1.2.2             bit_4.6.0               xfun_0.62              
+    [22] XVector_0.55.0          rmarkdown_2.32          ragg_1.5.2             
+    [25] purrr_1.2.2             bit_4.6.0               xfun_0.63              
     [28] cachem_1.1.0            jsonlite_2.0.0          blob_1.3.0             
-    [31] DelayedArray_0.39.8     parallel_4.6.1          cluster_2.1.8.3        
+    [31] DelayedArray_0.41.0     parallel_4.7.0          cluster_2.1.8.3        
     [34] R6_2.6.1                stringi_1.8.9           bslib_0.12.0           
     [37] RColorBrewer_1.1-3      jquerylib_0.1.4         assertthat_0.2.1       
     [40] Rcpp_1.1.2              bookdown_0.48           iterators_1.0.14       
-    [43] knitr_1.52              BiocBaseUtils_1.15.1    igraph_2.3.4           
+    [43] knitr_1.52              BiocBaseUtils_1.17.0    igraph_2.3.4           
     [46] Matrix_1.7-6            tidyselect_1.2.1        abind_1.4-8            
     [49] yaml_2.3.12             doParallel_1.0.17       codetools_0.2-20       
-    [52] curl_8.1.0              plyr_1.8.9              lattice_0.23-1         
-    [55] tibble_3.3.1            withr_3.0.3             KEGGREST_1.53.6        
-    [58] evaluate_1.0.5          desc_1.4.3              BiocFileCache_3.3.3    
-    [61] circlize_0.4.18         ExperimentHub_3.3.2     Biostrings_2.81.9      
+    [52] curl_8.2.0              plyr_1.8.9              lattice_0.23-1         
+    [55] tibble_3.3.1            withr_3.0.3             KEGGREST_1.55.0        
+    [58] evaluate_1.0.5          desc_1.4.3              BiocFileCache_3.5.0    
+    [61] circlize_0.4.18         ExperimentHub_3.5.0     Biostrings_2.83.1      
     [64] pillar_1.11.1           BiocManager_1.30.27     filelock_1.0.3         
-    [67] foreach_1.5.2           BiocVersion_3.24.0      glue_1.8.1             
-    [70] lazyeval_0.2.3          tools_4.6.1             AnnotationHub_4.3.3    
+    [67] foreach_1.5.2           BiocVersion_3.25.1      glue_1.8.1             
+    [70] lazyeval_0.2.3          tools_4.7.0             AnnotationHub_4.5.0    
     [73] fs_2.1.0                tidyr_1.3.2             MsCoreUtils_1.25.4     
-    [76] AnnotationDbi_1.75.2    colorspace_2.1-4        cli_3.6.6              
-    [79] rappdirs_0.3.4          textshaping_1.0.5       S4Arrays_1.13.2        
-    [82] arrow_26.0.0            dplyr_1.2.1             AnnotationFilter_1.37.0
-    [85] sass_0.4.10             digest_0.6.39           SparseArray_1.13.4     
+    [76] AnnotationDbi_1.77.1    colorspace_2.1-4        cli_3.6.6              
+    [79] rappdirs_0.3.4          textshaping_1.1.0       S4Arrays_1.15.0        
+    [82] arrow_26.0.1.1          dplyr_1.2.1             AnnotationFilter_1.39.0
+    [85] sass_0.5.0              digest_0.6.39           SparseArray_1.15.0     
     [88] rjson_0.2.23            htmlwidgets_1.6.4       memoise_2.0.1          
     [91] htmltools_0.5.9         pkgdown_2.2.1.9000      lifecycle_1.0.5        
     [94] httr_1.4.9              GlobalOptions_0.1.4     MASS_7.3-66            
