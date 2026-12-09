@@ -50,8 +50,8 @@ name: R-CMD-check-bioc
 ## "/nocache" in the commit message.
 env:
   has_testthat: 'true'
-  run_covr: 'false'
-  run_pkgdown: 'true' ## use dedicated action pkgdown.yaml
+  run_covr: 'true'
+  run_pkgdown: 'true'
   has_RUnit: 'false'
   cache-version: 'cache-v2'
 
@@ -213,9 +213,9 @@ jobs:
         run: BiocManager::install("magick")
         shell: Rscript {0}
 
-      - name: Manually install vsn
-        run: remotes::install_git("https://git.bioconductor.org/packages/vsn")
-        shell: Rscript {0}
+      ## - name: Manually install vsn
+      ##   run: remotes::install_git("https://git.bioconductor.org/packages/vsn")
+      ##   shell: Rscript {0}
 
       ## See https://github.com/Bioconductor/bioconductor_docker/issues/22
       - name: Manually install preprocessCore
@@ -224,16 +224,8 @@ jobs:
           cd preprocessCore
           R CMD INSTALL --configure-args="--disable-threading"  .
 
-      - name: Install MsCoreUtils from Github (>= 1.25.3)
-        run: BiocManager::install("RforMassSpectrometry/MsCoreUtils")
-        shell: Rscript {0}
-
-      ## - name: Install MsDataHub from Github (>= 1.3.3)
-      ##   run: BiocManager::install("RforMassSpectrometry/MsDataHub")
-      ##   shell: Rscript {0}
-
-      ## - name: Install ProtGenerics from Github (>= 1.35.1)
-      ##   run: BiocManager::install("RforMassSpectrometry/ProtGenerics")
+      ## - name: Install MsCoreUtils from Github (>= 1.25.3)
+      ##   run: BiocManager::install("RforMassSpectrometry/MsCoreUtils")
       ##   shell: Rscript {0}
 
       - name: Session info
