@@ -1,3 +1,13 @@
+# QFeatures 1.25
+
+## QFeatures 1.25.1
+
+- Fix struture arg names (for R 4.7).
+
+## QFeatures 1.25.0
+
+- New devel version
+
 # QFeatures 1.23
 
 ## QFeatures 1.23.3
