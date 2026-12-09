@@ -7,3 +7,4 @@
 logo.png
 ^pkgdown$
 NOTES.org
+^\.github$
