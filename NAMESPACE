@@ -124,4 +124,5 @@ importFrom(utils,
   setTxtProgressBar,
   txtProgressBar
 )
+importMethodsFrom(MatrixGenerics,rowSds)
 importMethodsFrom(ProtGenerics,filterFeatures)

@@ -155,8 +155,8 @@ test_that("aggregate by matrix and (atomic) vector work (1)", {
     adjSequence <- structure(
         c(1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1,
           1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1),
-        .Dim = c(10L, 3L),
-        .Dimnames = list(
+        dim = c(10L, 3L),
+        dimnames = list(
             paste0("PSM", 1:10),
             c("SYGFNAAR", "ELGNDAYK", "IAEESNFPFIK")))
     ## 1.1 aggregate PSMs to peptides by vector
@@ -183,8 +183,8 @@ test_that("aggregate by matrix and (atomic) vector work (1)", {
     ## generated with PSMatch::makeAdjacencyMatrix(rowData(se2)$Protein)
     adjProtein <- structure(
         c(1, 1, 0, 0, 0, 1),
-        .Dim = 3:2,
-        .Dimnames = list(c("SYGFNAAR", "ELGNDAYK", "IAEESNFPFIK"),
+        dim = 3:2,
+        dimnames = list(c("SYGFNAAR", "ELGNDAYK", "IAEESNFPFIK"),
                          c("ProtA", "ProtB")))
     ## 2.1 aggregate peptides to proteins by (atomic) vector
     se3 <- aggregateFeatures(se1, "Protein", colSums)
@@ -213,8 +213,8 @@ test_that("aggregate by matrix and (atomic) vector work (2)", {
     ## generated with PSMatch::makeAdjacencyMatrix(rowData(se)$Protein)
     adjProtein <- structure(
         c(1, 0, 0, 1, 0, 1, 1, 0, 0, 0, 1, 0),
-        .Dim = 4:3,
-        .Dimnames = list(c("ELGNDAYK", "IAEESNFPFIK", "PEPTIDE", "SYGFNAAR"),
+        dim = 4:3,
+        dimnames = list(c("ELGNDAYK", "IAEESNFPFIK", "PEPTIDE", "SYGFNAAR"),
                          c("ProtA", "ProtB", "ProtC")))
     adjacencyMatrix(se) <- adjProtein
     se2 <- aggregateFeatures(se, "adjacencyMatrix", MsCoreUtils::colSumsMat)
